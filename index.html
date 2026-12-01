@@ -3,27 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RRB Ace</title>
+<title>Exam practice apps: UTME Ace and RRB Ace</title>
 <style>
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: #F0F2F5; color: #1A1C1E; line-height: 1.6; }
-  header { background: #003580; color: #fff; padding: 48px 20px; text-align: center; border-top: 8px solid #FF6F00; }
-  header h1 { margin: 0; font-size: 40px; }
-  header p { margin: 8px 0 0; color: #FFC27A; font-size: 18px; }
-  main { max-width: 640px; margin: 0 auto; padding: 24px 20px 48px; }
-  a.button { display: inline-block; background: #FF6F00; color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 28px; font-weight: 600; }
+  header { color: #fff; padding: 40px 20px; text-align: center; }
+  header h1 { margin: 0; font-size: 36px; }
+  header p { margin: 8px 0 0; font-size: 18px; }
+  header.utme { background: #0B6B3A; border-top: 8px solid #E08A00; }
+  header.utme p { color: #FFD68A; }
+  header.rrb { background: #003580; border-top: 8px solid #FF6F00; }
+  header.rrb p { color: #FFC27A; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 20px 40px; }
+  a.button { display: inline-block; color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 28px; font-weight: 600; }
+  .utme a.button { background: #E08A00; }
+  .rrb a.button { background: #FF6F00; }
   a { color: #003580; }
   small { color: #50606F; }
 </style>
 </head>
 <body>
-<header>
+<header class="utme">
+  <h1>UTME Ace</h1>
+  <p>JAMB CBT practice for all your subjects</p>
+</header>
+<main class="utme">
+  <p>UTME Ace is a practice app for the Nigerian JAMB UTME: Use of English and twelve other subjects, mock exams in the real 180-question pattern scored out of 400, and an explanation with every question. No activation code, and it works offline.</p>
+  <p><a class="button" href="https://play.google.com/store/apps/details?id=com.utmeace.prep">Get it on Google Play</a></p>
+  <p><a href="https://dnmol.github.io/utmeace-privacy-policy.html">Privacy policy</a></p>
+  <p><small>UTME Ace is an independent study app. It is not affiliated with or endorsed by the Joint Admissions and Matriculation Board (JAMB) or any government body. Its questions are original practice questions, not past examination questions.</small></p>
+</main>
+<header class="rrb">
   <h1>RRB Ace</h1>
   <p>20,000+ practice questions for Railway exams</p>
 </header>
-<main>
+<main class="rrb">
   <p>RRB Ace is a practice app for Indian Railway recruitment exams: RRB NTPC, Group D, ALP, Technician, JE and RPF Constable / SI. Every question is in Hindi and English and comes with an explanation. Mock exams follow the real pattern of each exam, and the app works offline.</p>
   <p><a class="button" href="https://play.google.com/store/apps/details?id=com.rrbace.prep">Get it on Google Play</a></p>
-  <p><a href="https://dnmol.github.io/rrbace.github.io/privacy-policy.html">Privacy policy</a></p>
+  <p><a href="https://dnmol.github.io/privacy-policy.html">Privacy policy</a></p>
   <p><small>RRB Ace is an independent study app. It is not affiliated with the Railway Recruitment Boards, the Railway Protection Force, Indian Railways or any Government of India body.</small></p>
 </main>
 </body>
